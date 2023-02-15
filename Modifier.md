@@ -1,5 +1,6 @@
 
 ![Заставка](https://user-images.githubusercontent.com/11166272/219116767-0a350b00-3b65-4f21-93bf-38012882f25b.png)
+   
 This plugin adds the functionality of copying modifiers to all objects without replacing other plugins.
 Compatible with Blender 2.91 or higher.
 

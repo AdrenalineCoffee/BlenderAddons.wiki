@@ -19,3 +19,4 @@ After installing the addon, you will have two buttons in the modifiers panel(Add
 >   3. Auto smooth 180°
 >   4. Apply Scale
 >   5. Mark all seams as sharp(for current HardSurf baking)
+![Screen](https://user-images.githubusercontent.com/11166272/219127373-d0fc4cfa-3c91-4184-a7db-ecc4f0daf9be.png)

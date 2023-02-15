@@ -13,7 +13,7 @@ Compatible with Blender 2.91 or higher.
 After installing the addon, you will have two buttons in the modifiers panel(Add To Selected, Export Modifier)
 * Add To Selected - copies all modifiers from the active object to all selected ones, works both with mesh objects and with curves, etc. If the selected object already has one of the copied modifiers, then it is not applied.
 [Video demonstration](https://youtu.be/Da7wgVKrhaQ)
-* Export Modifier - prepares your mesh for export to other programs for subsequent baking.
+* Export Modifier - prepares your mesh for export to other programs for subsequent baking (The model must be deployed before it can be unwrapped).
  >  1. Add modifier Triangulate
 >   2. Add modifier Weighted Normal (Keep Sharp)
 >   3. Auto smooth 180°

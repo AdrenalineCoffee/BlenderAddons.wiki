@@ -1,7 +1,9 @@
+
+![Заставка](https://user-images.githubusercontent.com/11166272/219116767-0a350b00-3b65-4f21-93bf-38012882f25b.png)
 This plugin adds the functionality of copying modifiers to all objects without replacing other plugins.
 Compatible with Blender 2.91 or higher.
 
-Main Features:
+### Main Features:
 1. Copy all plugins from active object to all selected ones
 2. Preparation of hardsurf meshes for export to other programs in 1 click
 
@@ -9,9 +11,7 @@ Main Features:
 
 After installing the addon, you will have two buttons in the modifiers panel(Add To Selected, Export Modifier)
 * Add To Selected - copies all modifiers from the active object to all selected ones, works both with mesh objects and with curves, etc. If the selected object already has one of the copied modifiers, then it is not applied.
-
-https://user-images.githubusercontent.com/11166272/219113573-bbb9bd28-8dc7-4d7c-830d-886cf77e9a17.mp4
-
+[Video demonstration](https://youtu.be/Da7wgVKrhaQ)
 * Export Modifier - prepares your mesh for export to other programs for subsequent baking.
  >  1. Add modifier Triangulate
 >   2. Add modifier Weighted Normal (Keep Sharp)
